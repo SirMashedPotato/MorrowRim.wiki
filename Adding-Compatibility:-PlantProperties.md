@@ -31,3 +31,13 @@ This is a list of `TerrainDef`s, and is used in conjunction with `forceOntoTerra
 In the above example, wild trama shrub will never spawn on marsh, marshy soil or ash-enriched soil.
 
 As an additional note, the Harmony patch is not capable of forcing plants to spawn on terrain they would never be able to spawn on. So the addition of `Marsh` is somewhat redundant by default.
+
+**ashLover**
+
+This is used by the `Plant_GrowthRate_AshStormPatch` Harmony patch. This causes plants to gain a boost to growth rate during weather that is marked as an ash storm, which will be covered by the `WeatherProperties` page. The plant will need to be unroofed to receive this boost.
+
+**ashLoverDegree**
+
+``public float ashLoverDegree = 0.1f;``
+
+This is the percentage boost to growth rate the plant will receive. By default, any plant that is an `ashLover` will gain a 10% boost to growth rate.
