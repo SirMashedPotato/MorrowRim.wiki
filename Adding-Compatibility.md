@@ -1,4 +1,4 @@
-ExtendedRaceProperties [Ash storms]
+# ExtendedRaceProperties, or How to Survive Ash Storms
 
 Plant Properties
 
