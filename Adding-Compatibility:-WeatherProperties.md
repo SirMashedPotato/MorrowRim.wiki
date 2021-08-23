@@ -31,22 +31,29 @@ Note that biomes take precedence. As an example, the lighting level of the bligh
 ```
 
 **increaseHeatLevels**
+
 This, and it's related float, don't do anything yet.
 
 **isAshStorm**
+
 Simply denotes if a weather is an ash storm. Used by several functions in MorrowRim, so if a weather is an ash storm it should have this set to true.
 
 **isBlightStorm**
+
 Same as above, but for blight storms. Used for literally nothing yet.
 
 **isFireStorm**
+
 Same as above, but for volcanic weather. No real use.
 
 **burnDamage**
+
 The severity of the burns inflicted by the `MorrowRim.WeatherEvent_FireDamage` event maker.
 
 **setFireToPawns** && **setFireToPlants**
+
 Denotes if a weather can set fire to pawns or plants. Only used if the weather also has the `MorrowRim.WeatherEvent_FireDamage` event maker.
 
 **fireSize**
+
 The size of the fires set by the `MorrowRim.WeatherEvent_FireDamage` event maker.
