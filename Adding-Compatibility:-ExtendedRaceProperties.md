@@ -35,15 +35,3 @@ This mod extension can also be added to plants, traits and hediffs, though only 
 </li>	
 ```
 ***
-
-### Plant Properties
-
-***
-
-### Weather Properties
-
-***
-
-### Yurt Extension
-
-***
