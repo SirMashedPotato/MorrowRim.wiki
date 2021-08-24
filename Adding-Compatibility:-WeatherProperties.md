@@ -13,6 +13,7 @@ The _WeatherProperties_ mod extension can be added to both biomes and weather de
 The only two variables that are used for biomes are `reduceLightLevels` and `reduceLightLevelsFactor`.
 
 **reduceLightLevels**
+
 A Boolean variable that controls if a biome, or weather, reduces the light levels of the map. This is used by the `GenCelestial_CelestialSunGlow_Patch` Harmony patch, and functions slightly differently for weathers and biomes.
 
 If added to a biome, the lighting level will be reduced by `reduceLightLevelsFactor` if the weather is anything but __Clear__.
