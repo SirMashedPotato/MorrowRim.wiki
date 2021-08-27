@@ -23,4 +23,4 @@ Removes the outside in blight storm thought from a pawn.
 
 **negateAcidRainBurns**
 
-Prevents pawns from suffering burns during a acid rain.
+Prevents pawns from suffering burns during acid rain.
