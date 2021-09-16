@@ -3,7 +3,7 @@ _MorrowRim.CompProperties_BeserkerRage_ causes a pawn to gain the specified hedi
 **A simpler example, from the ogrim**
 ```xml
 <comps>
-     <li Class="MorrowRim_Orsimir.CompProperties_BeserkerRage">
+     <li Class="MorrowRim.CompProperties_BeserkerRage">
           <hediffDef>MorrowRim_TitanMode</hediffDef>
           <enableAugments>false</enableAugments>
           <enableTracker>false</enableTracker>
@@ -15,7 +15,7 @@ Any ogrim will gain the `MorrowRim_TitanMode` hediff once it reaches 60% pain. A
 **A more complicated example, from Orsimer**
 ```xml
 <comps>
-     <li Class="MorrowRim_Orsimir.CompProperties_BeserkerRage">
+     <li Class="MorrowRim.CompProperties_BeserkerRage">
           <hediffDef>MorrowRim_BeserkerRage</hediffDef>
           <recordDef>MorrowRim_OrsimerEnrages</recordDef>
           <enableAugments>true</enableAugments>
@@ -58,14 +58,14 @@ Very simple, you will need an apparel def and a hediff def, which can be include
 
 ```xml
 <li Class="PatchOperationAdd">
-     <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName = "MorrowRim_OrsimerRace"]/comps/li[@Class="MorrowRim_Orsimir.CompProperties_BeserkerRage"]/totems</xpath>
+     <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName = "MorrowRim_OrsimerRace"]/comps/li[@Class="MorrowRim.CompProperties_BeserkerRage"]/totems</xpath>
      <value>
           <li>MorrowRim_Apparel_TotemTitan</li>
      </value>
 </li>
 				
 <li Class="PatchOperationAdd">
-     <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName = "MorrowRim_OrsimerRace"]/comps/li[@Class="MorrowRim_Orsimir.CompProperties_BeserkerRage"]/augments</xpath>
+     <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName = "MorrowRim_OrsimerRace"]/comps/li[@Class="MorrowRim.CompProperties_BeserkerRage"]/augments</xpath>
      <value>
           <li>MorrowRim_TitanMode</li>
      </value>
