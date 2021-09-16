@@ -1,4 +1,4 @@
-_MorrowRim_Orsimir.CompProperties_BeserkerRage_ causes a pawn to gain the specified hediff once their pain level rises above 60%. This was originally made for Orsimer, but is also included in MorrowRim. Of course this comp can be used for non-rage based purposes.
+_MorrowRim.CompProperties_BeserkerRage_ causes a pawn to gain the specified hediff once their pain level rises above 60%. This was originally made for Orsimer, but is also included in MorrowRim. Of course this comp can be used for non-rage based purposes.
 
 **A simpler example, from the ogrim**
 ```xml
