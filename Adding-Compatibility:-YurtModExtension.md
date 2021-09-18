@@ -21,6 +21,10 @@ Prevents pawns from suffering ash clogged servos during an ash storm.
 
 Removes the outside in blight storm thought from a pawn.
 
+**negateAcidRainThought**
+
+Removes the outside in acid rain thought from a pawn.
+
 **negateAcidRainBurns**
 
 Prevents pawns from suffering burns during acid rain.
